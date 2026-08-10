@@ -1,5 +1,5 @@
 {
-  "packageName": "org.telegram.messenger",
+  "packageName": "org.telegram.messenger.modhub",
   "versionName": "12.8.3",
   "forceUpdate": false,
   "ExpiredDate": "2025/11/22 02:20",
